@@ -20,4 +20,4 @@ const useCacheContext = () => {
   return useContext(CacheContext)
 }
 
-export default { FeatureProvider, useCacheContext };
+export default { CacheProvider, useCacheContext };
